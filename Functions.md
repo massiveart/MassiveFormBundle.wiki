@@ -12,9 +12,9 @@
 2. translations<br>
 3. settings:
 
-*multiple recipients 
-*sender
-*thank you page (website & mail)
+* multiple recipients 
+* sender
+* thank you page (website & mail)
 
 **Questions:**
 

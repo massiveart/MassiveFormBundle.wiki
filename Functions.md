@@ -10,7 +10,8 @@
 
 1. form structure<br>
 2. translations<br>
-3. settings: <br>
+3. settings:
+
 *multiple recipients 
 *sender
 *thank you page (website & mail)

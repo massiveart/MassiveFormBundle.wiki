@@ -1,18 +1,25 @@
-**Standard field types**
-
-* text field: title, mandatory
-* text area: title, mandatory
+**Fixed field types**
 * e-mail & e-mail validation: title, mandatory
 * salutation: title, mandatory, drop-down mr. & mrs.
+* first name:: title, mandatory
+* last name:: title, mandatory
+* street: : title, mandatory
+* street nr: : title, mandatory
+* city: : title, mandatory
+* postcode: title, mandatory
 * country: title, mandatory, country selection
 * phone: title, mandatory, country selection & number – 2 fields
+
+**Custom field types**
+* text field: title, mandatory
+* text area: title, mandatory
 * upload: title, mandatory, file types – images, documents, videos?, multiple uploads?
 * checkbox: title, mandatory, options, alternative option & text field
 * radio buttons: title, mandatory, options, alternative option & text field
 * drop-down: title, mandatory, options, alternative option & text field
 * newsletter registration (checkbox): title  
-* conditions (checkbox): title, text with link
-* google captcha
+* conditions (checkbox): title, text with link, mandatory
+* google captcha, mandatory
 
 **Extended field types** 
 

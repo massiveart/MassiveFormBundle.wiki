@@ -15,7 +15,8 @@
 * text area: title, mandatory
 * upload: title, mandatory, file types – images, documents, videos?, multiple uploads?
 * checkbox: title, mandatory, options, alternative option & text field
-* radio buttons: title, mandatory, options, alternative option & text field
+* radio buttons: title, mandatory, options (text fields), alternative option & text field
+* date: title, mandatory, dd/mm/yyyy, calendar yes/no
 * drop-down: title, mandatory, options, alternative option & text field
 * newsletter registration (checkbox): title  
 * conditions (checkbox): title, text with link, mandatory

@@ -17,11 +17,10 @@
 **Extended field types** 
 
 Quiz:
-* checkbox: title, mandatory, options, multiple correct answers (checkboxes)
-* radio buttons: title, mandatory, options, correct answer (radio)
-* drop-down: title, mandatory, options, correct answer (radio)
+* checkbox: title/question, help text, mandatory, options, multiple correct answers (checkboxes)
+* radio buttons: title/question,  help text, mandatory, options, correct answer (radio)
+* drop-down: title/question,  help text, mandatory, options, correct answer (radio)
 
 **Field Cluster**
 
 * standard contact form: salutation, first name, last name, e-mail, e-mail validation, phone, text area
-

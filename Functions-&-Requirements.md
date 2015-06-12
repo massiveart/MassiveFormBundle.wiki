@@ -9,7 +9,8 @@
 
 1. form structure
 2. translations
-3. settings:
+3. settings
+4. User List
 
 * multiple recipients & default recipients
 * sender

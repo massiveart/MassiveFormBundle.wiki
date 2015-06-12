@@ -8,8 +8,8 @@
 
 **Tabs:**
 
-1. form structure<br>
-2. translations<br>
+1. form structure
+2. translations
 3. settings:
 
 * multiple recipients 

@@ -10,11 +10,14 @@
 1. form structure
 2. translations
 3. settings
-4. User List
 
+* send button title
 * multiple recipients & default recipients
 * sender
 * thank you page (website & mail)
+
+4. User List
+
 
 **Requirements**
 

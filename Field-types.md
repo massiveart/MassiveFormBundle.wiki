@@ -1,7 +1,7 @@
 **Standard field types**
 
-* text field: title, mandatory, columns
-* text area: title, mandatory, columns
+* text field: title, mandatory
+* text area: title, mandatory
 * e-mail & e-mail validation: title, mandatory
 * salutation: title, mandatory, drop-down mr. & mrs.
 * country: title, mandatory, country selection
@@ -23,5 +23,4 @@ Quiz:
 **Field Cluster**
 
 * standard contact form: salutation, first name, last name, e-mail, e-mail validation, phone, text area
-
 

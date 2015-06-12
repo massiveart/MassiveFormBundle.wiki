@@ -7,6 +7,7 @@
 * default recipients
 
 **Tabs:**
+
 1. form structure<br>
 2. translations<br>
 3. settings: <br>
@@ -15,6 +16,7 @@
 *thank you page (website & mail)
 
 **Questions:**
+
 1. default form and language copies
 2. save changes in all languages
 3. copy form page function – not available at the moment for global content (ex. snippets)

@@ -11,6 +11,7 @@
 * radio buttons: title, mandatory, options, alternative option & text field
 * drop-down: title, mandatory, options, alternative option & text field
 * newsletter registration (checkbox): title  
+* conditions (checkbox): title, text with link
 * google captcha
 
 **Extended field types** 

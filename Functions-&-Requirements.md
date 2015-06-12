@@ -1,10 +1,9 @@
+**Functions**
+
 * columns drag & drop function
-* separate translations from form structure
 * export functions (user list)
 * RSS function
 * visualization user list 
-* multilanguage
-* default recipients
 
 **Tabs:**
 
@@ -12,9 +11,16 @@
 2. translations
 3. settings:
 
-* multiple recipients 
+* multiple recipients & default recipients
 * sender
 * thank you page (website & mail)
+
+**Requirements**
+
+* separate translations from form structure
+* multilanguage/translations
+* hidden captcha field
+* tracking
 
 **Questions:**
 
@@ -24,3 +30,4 @@
 4. fallback for shadow pages
 5. save contacts in CRM module (same mail address but different name)
 6. user permissions form admin & form translation
+7. thank you page with unique url
